@@ -1,5 +1,7 @@
 Os Endpoints utilizados nesse projeto são:
 
+- companyName - Nome da empresa, por exemplo: Itaú
+- companyID - ID da empresa no sistema do Reclame Aqui, no caso do Itaú: 2406
 
 * https://iosearch.reclameaqui.com.br
   * /raichu-io-site-search-0.0.1-SNAPSHOT
