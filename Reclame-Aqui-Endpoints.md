@@ -12,8 +12,11 @@ Os Endpoints utilizados nesse projeto são:
     * /query/companyComplains/**{complainsQuantity}**/0?company=**{companyID}**&evaluated=bool:true
     * /query/companyComplains/**{complainsQuantity}**/0?company=**{companyID}**&deleted=bool:true
     * /complains?index=0&offset=4&order=created&orderType=desc&fields=id,title,evaluation&company=**{companyID}**&status=ANSWERED&evaluated=bool:true&solved=bool:true&deleted=bool:false
+    * /complains?productType=undefined&company=**{companyID}**&offset=10&deleted=bool:false
 
 * https://iosite.reclameaqui.com.br
+  * /raichu-io-site-0.0.1-SNAPSHOT
+    * /company/**{companyID}**/indexevolution
   
 * https://api-premio.reclameaqui.com.br
   * companies/raichuId/**{companyID}**
