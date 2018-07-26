@@ -10,6 +10,7 @@ Os Endpoints utilizados nesse projeto são:
     * /saleproducts/company/**{companyID}**/term/all/featured/all/0/5/productStatusCode/desc
     * /query/companyComplains/**{complainsQuantity}**/0?company=**{companyID}**
     * /query/companyComplains/**{complainsQuantity}**/0?company=**{companyID}**&evaluated=bool:true
+    * /query/companyComplains/**{complainsQuantity}**/0?company=**{companyID}**&deleted=bool:true
     * /complains?index=0&offset=4&order=created&orderType=desc&fields=id,title,evaluation&company=**{companyID}**&status=ANSWERED&evaluated=bool:true&solved=bool:true&deleted=bool:false
 
 * https://iosite.reclameaqui.com.br
