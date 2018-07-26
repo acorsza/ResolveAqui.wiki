@@ -1,0 +1,1 @@
+Os Endpoints utilizados nesse projeto são:
